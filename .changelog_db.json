@@ -1780,6 +1780,7 @@
   "https://shopify.dev/changelog/store-credit-now-supports-company-locations-as-account-owners-in-admin-and-customer-apis",
   "https://shopify.dev/changelog/store-credit-primitive-and-api-now-available-in-developer-preview",
   "https://shopify.dev/changelog/store-specific-status-now-available-on-shopify-s-updated-status-page",
+  "https://shopify.dev/changelog/storefront-api-2027-01-ask-storeavailability-for-physical-storefronts-with-physicalstorefront-true",
   "https://shopify.dev/changelog/storefront-api-allows-for-cross-origin-resource-sharing",
   "https://shopify.dev/changelog/storefront-api-cart-bxgy-discount-line-folding",
   "https://shopify.dev/changelog/storefront-api-cart-checkouturl-now-contains-key-param",
