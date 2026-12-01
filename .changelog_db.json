@@ -540,6 +540,7 @@
   "https://shopify.dev/changelog/display-both-related-and-complementary-product-recommendations-on-storefronts",
   "https://shopify.dev/changelog/display-business-imprint-on-shopify-s-app-store-and-theme-store",
   "https://shopify.dev/changelog/display-duties-with-liquid-using-order-total_duties",
+  "https://shopify.dev/changelog/displayname-no-longer-exposes-unapproved-email-or-phone",
   "https://shopify.dev/changelog/domain-data-available-using-admin-graphql-api-and-webhooks",
   "https://shopify.dev/changelog/downgrade-app-access-scopes-from-write-to-read",
   "https://shopify.dev/changelog/draft-order-and-transfer-shipment-inventory-is-moving-from-reserved-to-committed",
