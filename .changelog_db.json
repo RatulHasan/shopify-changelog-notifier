@@ -1980,6 +1980,7 @@
   "https://shopify.dev/changelog/trackingparameters-is-available-on-product-collection-article-post-and-searchquerysuggestion-graphql-types",
   "https://shopify.dev/changelog/transaction-fees-available-on-the-ordertransaction-resource",
   "https://shopify.dev/changelog/transaction-in-admin-rest-api-will-now-return-the-total-unsettled-set-amount",
+  "https://shopify.dev/changelog/transfer-custom-apps-to-merchant-organizations",
   "https://shopify.dev/changelog/transition-of-application-credit-creation-to-the-partner-api",
   "https://shopify.dev/changelog/translatable-content-that-is-specific-to-a-market-context-is-now-exposed",
   "https://shopify.dev/changelog/translatable-default-values-in-theme-settings-schema",
