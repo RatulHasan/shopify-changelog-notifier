@@ -1654,6 +1654,7 @@
   "https://shopify.dev/changelog/server-pixels-added-subtotalprice-to-checkout-events",
   "https://shopify.dev/changelog/server-pixels-limited-release",
   "https://shopify.dev/changelog/server-pixels-now-has-order_id-as-part-of-the-checkout_completed-event",
+  "https://shopify.dev/changelog/service-account-tokens-no-longer-receive-app-client-secrets",
   "https://shopify.dev/changelog/servicecode-is-available-on-the-deliverymethod-api",
   "https://shopify.dev/changelog/serving-errors-on-a-fulfillment-orders-opt-out-fulfillment-service-creation-and-modification",
   "https://shopify.dev/changelog/session-tokens-and-app-listings-automatically-checked-before-submitting-for-app-review",
