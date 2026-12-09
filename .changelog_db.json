@@ -1647,6 +1647,7 @@
   "https://shopify.dev/changelog/selling-plan-group-limit-increase",
   "https://shopify.dev/changelog/selling-plans-are-deleted-48-hours-after-a-merchant-uninstalls-their-subscriptions-app",
   "https://shopify.dev/changelog/selling-plans-can-now-specify-a-fixed-cutoff-day-for-a-delivery-policy",
+  "https://shopify.dev/changelog/selling-plans-x-bundles",
   "https://shopify.dev/changelog/sellingplan-and-sellingplangroup-fields-are-supported-by-the-translations-api",
   "https://shopify.dev/changelog/sellingplan-metafields-are-now-available-in-the-admin-and-storefront-api",
   "https://shopify.dev/changelog/sellingplannotapplicableoncompanylocation-warning-code-for-storefront-api",
